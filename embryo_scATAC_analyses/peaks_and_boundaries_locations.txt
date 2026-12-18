@@ -1,0 +1,16 @@
+# REC chr1:
+# Peak positions: 0.3183183 0.4704705 
+# Boundary (local minimum): 0.4214214
+
+# REC chr2:
+# Peak positions: 0.3603604 0.5125125 
+# Boundary (local minimum): 0.4694695
+
+# PECP3 chr1:
+# Peak positions: 0.4574575 0.5995996 
+# Boundary (local minimum): 0.5385385 
+
+
+# PECP3 chr2:
+# Peak positions: 0.4684685 0.6146146 
+# Boundary (local minimum): 0.5675676 
