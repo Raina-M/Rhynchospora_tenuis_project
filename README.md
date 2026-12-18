@@ -28,6 +28,21 @@ The genotyping of single pollen nuclei used the same pipeline as described in [C
 ## Single cell ATAC-seq analyses of embryo and endosperm nuclei
 The pipeline is similar to single cell pipeline for pollen nuclei in general with minor modifications. The complete pipeline is available in the folder `embryo_scATAC_analyses/`. This pipeline took the 10X scATAC-seq of embryo nuclei from _R. tenuis_ REC accession as an example. The endosperm analyses has no difference to it. 
 
+### Assignment of embryo and endosperm nuclei (Figure 4j–k)
+
+Embryo and endosperm nuclei were initially separated by flow cytometry and used to prepare two independent scATAC-seq libraries. However, the haplotype-specific marker ratios revealed that both libraries contained a mixture of embryo and endosperm nuclei. We suspect that the difference in DNA content between the two types of nuclei (equivalent to one haplotype genome) was insufficient for reliable separation by flow cytometry.
+
+For downstream analysis, nuclei from the two libraries were therefore combined, and embryo/endosperm identities were assigned solely on the basis of the per-nucleus haplotype-specific marker ratios, rather than the original library labels. See [`sort_cells.R`](embryo_scATAC_analyses/sort_cells.R) and [`sort_cells.sh`](embryo_scATAC_analyses/sort_cells.sh) for the cell identity assignment.
+
+For accession PECP-48, the approximate haplotype 1 (h1) marker ratio peaks are:
+
+| Nucleus identity | Chromosome 1 | Chromosome 2 |
+| --- | ---: | ---: |
+| Embryo | 46% | 47% |
+| Endosperm | 60% | 62% |
+
+Figure 4k shows the distribution of per-nucleus h1 marker ratios with embryo and endosperm nuclei combined, explaining the two peaks. These peaks should not be directly equated with pooled haplotype fractions calculated separately for the original flow cytometry-sorted libraries.
+
 `plot_AF_along_chrs.R`: __Figure 4j__.
 
 `plot_AF_along_chrs.R`: __Figure 4k__.
